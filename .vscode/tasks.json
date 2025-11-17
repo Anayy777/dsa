@@ -1,0 +1,53 @@
+// {
+//   "version": "2.0.0",
+//   "tasks": [
+//     {
+//       "label": "C++ build for debugging",
+//       "type": "shell",
+//       "command": "g++ -g \"${file}\" -o \"${fileDirname}/a.out\"",
+//       "group": "build",
+//       "problemMatcher": ["$gcc"]
+//     },
+//     {
+//       "label": "Compile and Run C++",
+//       "type": "shell",
+//       "command": "g++ \"${file}\" -o \"${fileDirname}/a.out\" && \"${fileDirname}/a.out\" < \"${fileDirname}/input.txt\" > \"${fileDirname}/output.txt\"",
+//       "group": {
+//         "kind": "build",
+//         "isDefault": true
+//       },
+//       "presentation": {
+//         "reveal": "silent"
+//       },
+//       "problemMatcher": ["$gcc"]
+//     }
+//   ]
+// }
+
+
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Compile and Run with Files",
+			"type": "shell",
+			"command": "g++ \"${file}\" -o \"${workspaceFolder}/a.out\" && \"${workspaceFolder}/a.out\" < \"${workspaceFolder}/input.txt\" > \"${workspaceFolder}/output.txt\"",
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"problemMatcher": [
+				"$gcc"
+			]
+		},
+		{
+			"label": "C++ build for debugging",
+			"type": "shell",
+			"command": "g++ -g \"${file}\" -o \"${workspaceFolder}/a.out\"",
+			"group": "build",
+			"problemMatcher": [
+				"$gcc"
+			]
+		}
+	]
+}
