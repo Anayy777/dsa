@@ -1,0 +1,1 @@
+the last node will connect to the first node other than that the implementation can be performed in single and doubly both 

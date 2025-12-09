@@ -60,17 +60,31 @@ vector<vector<int>> levelOrder(Node* root){
     
 }
 //recursive function to find depth of a binary tree
-int* depth(Node* root){
+int depth(Node* root){
     if(root == NULL){
         return 0;
     }
 
-    int* leftDepth = depth(root->left);
-    int* rigthDepth = depth(root->right);
+    int leftDepth = depth(root->left);
+    int rigthDepth = depth(root->right);
 
     return 1 + max(leftDepth , rigthDepth);
     
 }
+
+
+int height(Node* root)
+{
+    if(root == NULL){
+        return 0;
+    }
+    
+    int lheight = height(root->left);
+    int rheight = height(root->right);
+    
+    return 1 + max(lheight , rheight);
+}
+
 
 int main(){
     Node* root = new Node(1);
@@ -93,7 +107,7 @@ int main(){
     cout << "\n";
 
     
-    // cout << "max depth : " << depth(root);
+    cout << "max depth : " << depth(root);
     
     return 0;   
 }
