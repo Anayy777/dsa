@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/anaygupta/Anay/ds-algo/pyq/recursive'
+relocations:     []
+...
